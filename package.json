@@ -1,0 +1,19 @@
+{
+  "name": "vite-project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "tl": "npx tailwindcss -i ./public/tailwind/tl.css -o ./public/css/main.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.18",
+    "vite": "^7.1.7"
+  },
+  "dependencies": {
+    "swiper": "^12.0.3"
+  }
+}
